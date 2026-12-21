@@ -133,7 +133,7 @@
       <circle class="liveRing" cx="0" cy="0" r="3.2" fill="none" stroke="#c8baf5" stroke-width="1.4"/>
       <circle class="liveDot" cx="0" cy="0" r="3.2" fill="#c8baf5"/>
     </g>
-    <text class="pillText" x="72" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.1" fill="#c8baf5">EMPIRE OF CAVEINE  ·  V2.4.0</text>
+    <text class="pillText" x="72" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.1" fill="#c8baf5">EMPIRE OF CAVEINE  ·  V2.4.1</text>
 
     <text x="44" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#eef4fb">Caveine Arbiter <tspan fill="#f5ccb8" font-size="20" dy="-6">✦</tspan></text>
     <text x="45" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#b7cade">Fair Review · Appeals Council · Case Integrity</text>
