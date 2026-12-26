@@ -17,6 +17,20 @@
 
 
 
+
+## Seri 2.7
+> Pembaruan seri 2.7.
+
+### 2.7.0 · 26 Des 2026
+Perbaikan privasi riwayat peringatan, penanda penyangga internal, dan kesiapan sinkronisasi web.
+
+**✨ Fitur Baru (1)**
+- Menampilkan keterangan penyangga pada kartu peninjauan internal dan menyiapkan sinkronisasi perubahan dari portal web.
+
+**🐞 Perbaikan & Peningkatan (3)**
+- Menyempurnakan pemeriksaan riwayat `/warnlog` dan menyembunyikan catatan rahasia dari daftar saran kode.
+- Memperbaiki perhitungan batas bobot sanksi saat putusan dan peninjauan banding diproses.
+- Mengunci penyembunyian bukti gambar dan menyamarkan identitas pada putusan batas usia, tindakan manual, serta kategori sensitif di `#caveine-court`.
 ## Seri 2.6
 > Pembaruan seri 2.6.
 
