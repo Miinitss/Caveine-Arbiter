@@ -21,6 +21,19 @@
 > Pembaruan seri 2.6.
 
 
+
+
+### 2.6.3 · 25 Des 2026
+Pembaruan v2.6.3 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (2)**
+- Pencarian nomor perkara serta pemeriksaan catatan banding kini memisahkan data simulasi dari data utama secara ketat dan akurat
+- Proses penutupan sambungan internal saat bot dimatikan kini lebih tangguh meskipun salah satu jalur sambungan mengalami gangguan
+### 2.6.2 · 23 Des 2026
+Pembaruan v2.6.2 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memisahkan data kasus dan ringkasan peringatan dari mode uji coba agar tidak bercampur dengan server utama
 ### 2.6.1 · 22 Des 2026
 Pembaruan v2.6.1 untuk peningkatan fitur dan stabilitas.
 
